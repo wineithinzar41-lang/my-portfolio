@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f7f6f2" />
+    <script>
+      ;(function () {
+        var key = 'portfolio-theme'
+        var dark = window.matchMedia('(prefers-color-scheme: dark)').matches
+        try {
+          var stored = window.localStorage.getItem(key)
+          if (stored === 'dark') dark = true
+          else if (stored === 'light') dark = false
+        } catch (error) {}
+        var root = document.documentElement
+        root.classList.toggle('dark', dark)
+        root.style.colorScheme = dark ? 'dark' : 'light'
+        var meta = document.querySelector('meta[name="theme-color"]')
+        if (meta) meta.setAttribute('content', dark ? '#07070a' : '#f7f6f2')
+      })()
+    </script>
+    <style>
+      html {
+        background-color: #f7f6f2;
+        color-scheme: light;
+      }
+      html.dark {
+        background-color: #07070a;
+        color-scheme: dark;
+      }
+    </style>
+    <meta
+      name="description"
+      content="Ei Thinzar Win is a Full-Stack Developer and Networking Engineer from Myanmar building responsive web applications and hands-on embedded/IoT projects with React, TypeScript, Node.js, ESP32, and Arduino."
+    />
+    <meta name="author" content="Ei Thinzar Win" />
+    <meta name="robots" content="index, follow" />
+
+    <meta
+      property="og:title"
+      content="Ei Thinzar Win — Full-Stack Developer & Networking Engineer"
+    />
+    <meta
+      property="og:description"
+      content="Building responsive web applications and connecting ideas across software, networking, and embedded technology."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/images/profile.jpg" />
+    <meta property="og:image:alt" content="Ei Thinzar Win profile photo" />
+    <meta property="og:locale" content="en_US" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Ei Thinzar Win — Full-Stack Developer & Networking Engineer"
+    />
+    <meta
+      name="twitter:description"
+      content="Building responsive web applications and connecting ideas across software, networking, and embedded technology."
+    />
+    <meta name="twitter:image" content="/images/profile.jpg" />
+
+    <link rel="preload" as="image" href="/images/profile.jpg" />
+
+    <title>Ei Thinzar Win — Full-Stack Developer & Networking Engineer</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

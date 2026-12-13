@@ -1,0 +1,102 @@
+import type { ComponentType } from 'react'
+import { Code2, Cpu, Network } from 'lucide-react'
+import { profile } from '../data/profile'
+import { Container } from '../components/layout/Container'
+import { Reveal } from '../components/ui/Reveal'
+import { SectionHeading } from '../components/ui/SectionHeading'
+
+const iconMap: Record<
+  string,
+  ComponentType<{ size?: number; className?: string }>
+> = {
+  code: Code2,
+  network: Network,
+  cpu: Cpu,
+}
+
+export function About() {
+  return (
+    <section
+      id="about"
+      className="relative border-t border-line py-20 sm:py-24 lg:py-28"
+    >
+      <Container>
+        <div className="grid gap-12 lg:grid-cols-[0.92fr_1.08fr] lg:gap-16">
+          <Reveal>
+            <SectionHeading
+              eyebrow="About me"
+              title={
+                <>
+                  A developer building{' '}
+                  <span className="font-serif font-normal italic text-accent-soft">
+                    across the stack.
+                  </span>
+                </>
+              }
+            />
+
+            <div className="mt-8 rounded-2xl border border-line bg-card/40 p-6 sm:p-7">
+              <p className="text-pretty text-[15px] leading-[1.85] text-muted-strong">
+                {profile.intro}
+              </p>
+
+              <div className="mt-6 flex flex-wrap gap-2">
+                <span className="rounded-full border border-accent/25 bg-accent/10 px-3 py-1.5 text-[11px] font-medium text-accent-soft">
+                  Third-year student
+                </span>
+                <span className="rounded-full border border-line bg-surface px-3 py-1.5 text-[11px] font-medium text-muted">
+                  {profile.location}
+                </span>
+                <span className="rounded-full border border-line bg-surface px-3 py-1.5 text-[11px] font-medium text-muted">
+                  Software + Hardware
+                </span>
+              </div>
+            </div>
+          </Reveal>
+
+          <div className="grid gap-4">
+            {profile.focusAreas.map((area, index) => {
+              const Icon = iconMap[area.icon] ?? Code2
+              return (
+                <Reveal key={area.title} delay={index * 0.08}>
+                  <article className="group relative overflow-hidden rounded-2xl border border-line bg-card/40 p-5 transition-colors duration-300 hover:border-accent/35 hover:bg-card/65 sm:p-7">
+                    <span
+                      aria-hidden="true"
+                      className="absolute right-5 top-4 font-serif text-3xl italic text-text/[0.06] transition-colors group-hover:text-text/[0.1]"
+                    >
+                      0{index + 1}
+                    </span>
+
+                    <div className="flex gap-4">
+                      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-line bg-surface text-accent-soft transition-colors group-hover:border-accent/40">
+                        <Icon size={19} />
+                      </span>
+                      <div className="min-w-0">
+                        <h3 className="text-base font-semibold tracking-[-0.015em] text-text sm:text-[17px]">
+                          {area.title}
+                        </h3>
+                        <p className="mt-2 max-w-lg text-sm leading-relaxed text-muted">
+                          {area.description}
+                        </p>
+                        <div className="mt-4 flex flex-wrap gap-1.5">
+                          {area.tags.map((tag) => (
+                            <span
+                              key={tag}
+                              className="rounded-md border border-line bg-surface/80 px-2 py-1 text-[10px] font-medium text-muted"
+                            >
+                              {tag}
+                            </span>
+                          ))}
+                        </div>
+                      </div>
+                    </div>
+                  </article>
+                </Reveal>
+              )
+            })}
+          </div>
+        </div>
+      </Container>
+    </section>
+  )
+}
