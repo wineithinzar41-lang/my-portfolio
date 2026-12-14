@@ -15,6 +15,7 @@ export const projects: Project[] = [
       'A multi-page recycling discovery experience built with React, TypeScript, and Tailwind CSS. The app includes a material catalog, product showcases, a process guide, an impact view, and an interactive quiz, along with search, favorites, theming, and English/Myanmar language support.',
     category: 'Web Development',
     cover: 'recycle',
+    role: 'Developer and repository author',
     tech: [
       'React',
       'TypeScript',
@@ -44,6 +45,8 @@ export const projects: Project[] = [
       'A full-stack coffee shop project with a React and TypeScript client and an Express + MongoDB server. The server exposes authentication, product, and order routes, while the client provides the storefront experience and data visualisation with Recharts.',
     category: 'Full-Stack',
     cover: 'coffee',
+    role:
+      'Collaborative team project; repository hosted on my GitHub profile',
     tech: [
       'React',
       'TypeScript',
@@ -72,6 +75,7 @@ export const projects: Project[] = [
       'A full-stack wallet concept built with a React and TypeScript client backed by an Express API and Prisma. The interface covers onboarding, login, a send-money flow, history, and settings views.',
     category: 'Full-Stack',
     cover: 'wallet',
+    role: 'Developer and repository author',
     tech: [
       'React',
       'TypeScript',
@@ -99,6 +103,7 @@ export const projects: Project[] = [
       'A React and TypeScript landing page created for a hackathon. It combines a responsive sidebar, a fintech-focused hero, and marketing sections using Tailwind CSS, DaisyUI, and Lucide icons.',
     category: 'Web Development',
     cover: 'hackathon',
+    role: 'Full-stack developer in a hackathon team',
     tech: ['React', 'TypeScript', 'Tailwind CSS', 'DaisyUI', 'Lucide React'],
     features: [
       'Responsive sidebar navigation',
@@ -117,6 +122,7 @@ export const projects: Project[] = [
       "A restaurant website with landing, home, menu, about, and detail views. The repository is described as a first project built with HTML, CSS, and JavaScript, and the source has since been organised as a React + Vite application.",
     category: 'Other',
     cover: 'restaurant',
+    role: 'Developer and repository author; first front-end project',
     tech: ['HTML', 'CSS', 'JavaScript', 'React', 'Vite'],
     features: [
       'Landing and home views',

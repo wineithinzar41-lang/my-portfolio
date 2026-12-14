@@ -30,6 +30,11 @@ export function ProjectCard({ project, onViewDetails }: ProjectCardProps) {
           {project.description}
         </p>
 
+        <p className="mt-2 text-[11px] leading-relaxed text-muted-strong">
+          <span className="font-semibold text-accent-soft">My role:</span>{' '}
+          {project.role}
+        </p>
+
         <div className="mt-4 flex flex-wrap gap-1.5">
           {visibleTech.map((tech) => (
             <span

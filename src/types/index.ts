@@ -100,6 +100,7 @@ export interface Project {
   about: string
   category: ProjectCategory
   cover: ProjectCover
+  role: string
   tech: string[]
   features: string[]
   sourceUrl: string

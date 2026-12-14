@@ -1,5 +1,6 @@
 import type { ComponentType } from 'react'
 import { Code2, Cpu, Network } from 'lucide-react'
+import { education } from '../data/education'
 import { profile } from '../data/profile'
 import { Container } from '../components/layout/Container'
 import { Reveal } from '../components/ui/Reveal'
@@ -51,6 +52,45 @@ export function About() {
                   Software + Hardware
                 </span>
               </div>
+
+              <h3 className="mt-6 border-t border-line pt-5 text-[10px] font-semibold uppercase tracking-[0.24em] text-muted">
+                At a glance
+              </h3>
+              <dl className="mt-4 grid gap-4 sm:grid-cols-2">
+                <div>
+                  <dt className="text-[10px] font-semibold uppercase tracking-[0.16em] text-muted">
+                    Role
+                  </dt>
+                  <dd className="mt-1.5 text-sm font-medium text-text">
+                    {profile.role}
+                  </dd>
+                </div>
+                <div>
+                  <dt className="text-[10px] font-semibold uppercase tracking-[0.16em] text-muted">
+                    Location
+                  </dt>
+                  <dd className="mt-1.5 text-sm font-medium text-text">
+                    {profile.location}
+                  </dd>
+                </div>
+                <div>
+                  <dt className="text-[10px] font-semibold uppercase tracking-[0.16em] text-muted">
+                    Education
+                  </dt>
+                  <dd className="mt-1.5 text-sm font-medium text-text">
+                    {education.currentYear} · {education.major},{' '}
+                    {education.institution}
+                  </dd>
+                </div>
+                <div>
+                  <dt className="text-[10px] font-semibold uppercase tracking-[0.16em] text-muted">
+                    Focus
+                  </dt>
+                  <dd className="mt-1.5 text-sm font-medium text-text">
+                    Full-stack web, networking, and embedded/IoT
+                  </dd>
+                </div>
+              </dl>
             </div>
           </Reveal>
 

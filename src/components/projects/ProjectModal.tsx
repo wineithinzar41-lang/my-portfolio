@@ -123,6 +123,15 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                 {project.about}
               </p>
 
+              <div className="mt-5">
+                <h4 className="text-[10px] font-semibold uppercase tracking-[0.22em] text-muted">
+                  My role
+                </h4>
+                <p className="mt-2 text-sm leading-relaxed text-muted-strong">
+                  {project.role}
+                </p>
+              </div>
+
               <div className="mt-6">
                 <h4 className="text-[10px] font-semibold uppercase tracking-[0.22em] text-muted">
                   Main features

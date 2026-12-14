@@ -31,10 +31,45 @@
         background-color: #07070a;
         color-scheme: dark;
       }
+      .seo-fallback {
+        max-width: 72rem;
+        margin: 0 auto;
+        padding: 2rem 1.25rem;
+        color: #1a1a1a;
+        font-family: system-ui, sans-serif;
+        line-height: 1.65;
+      }
+      html.dark .seo-fallback {
+        color: #f2f2f2;
+      }
+      .seo-fallback h1 {
+        margin: 0 0 1rem;
+        font-size: 1.75rem;
+        line-height: 1.2;
+      }
+      .seo-fallback h2 {
+        margin: 2rem 0 0.75rem;
+        font-size: 1.3rem;
+        line-height: 1.3;
+      }
+      .seo-fallback h3 {
+        margin: 1.25rem 0 0.5rem;
+        font-size: 1.05rem;
+      }
+      .seo-fallback p,
+      .seo-fallback li {
+        margin: 0.5rem 0;
+      }
+      .seo-fallback ul {
+        padding-left: 1.25rem;
+      }
+      .seo-fallback a {
+        color: inherit;
+      }
     </style>
     <meta
       name="description"
-      content="Ei Thinzar Win is a Full-Stack Developer and Networking Engineer from Myanmar building responsive web applications and hands-on embedded/IoT projects with React, TypeScript, Node.js, ESP32, and Arduino."
+      content="Portfolio of Ei Thinzar Win, a Full-Stack Developer and Networking Engineer in Myanmar. Explore web development, networking, and embedded/IoT projects."
     />
     <meta
       name="keywords"
@@ -94,33 +129,58 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Ei Thinzar Win",
-        "jobTitle": "Full-Stack Developer & Networking Engineer",
-        "description": "Full-Stack Developer and Networking Engineer building responsive web applications and hands-on embedded/IoT projects.",
-        "url": "https://ei-thinzar-win.vercel.app/",
-        "image": "https://ei-thinzar-win.vercel.app/images/profile.jpg",
-        "email": "mailto:eithinxar@gmail.com",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "Myanmar"
-        },
-        "sameAs": [
-          "https://github.com/wineithinzar41-lang",
-          "https://www.linkedin.com/in/ei-thinzar-win-6a55ab39a",
-          "https://www.facebook.com/share/1AHyMMPyfi/"
-        ],
-        "knowsAbout": [
-          "Full-stack web development",
-          "React",
-          "TypeScript",
-          "Node.js",
-          "Express",
-          "Networking",
-          "TCP/IP",
-          "ESP32",
-          "Arduino",
-          "Internet of Things"
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://ei-thinzar-win.vercel.app/#person",
+            "name": "Ei Thinzar Win",
+            "jobTitle": "Full-Stack Developer & Networking Engineer",
+            "description": "Full-Stack Developer and Networking Engineer building responsive web applications and hands-on embedded/IoT projects.",
+            "url": "https://ei-thinzar-win.vercel.app/",
+            "image": "https://ei-thinzar-win.vercel.app/images/profile.jpg",
+            "email": "mailto:eithinxar@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "Myanmar"
+            },
+            "sameAs": [
+              "https://github.com/wineithinzar41-lang",
+              "https://www.linkedin.com/in/ei-thinzar-win-6a55ab39a",
+              "https://www.facebook.com/share/1AHyMMPyfi/"
+            ],
+            "knowsAbout": [
+              "Full-stack web development",
+              "React",
+              "TypeScript",
+              "Node.js",
+              "Express",
+              "Networking",
+              "TCP/IP",
+              "ESP32",
+              "Arduino",
+              "Internet of Things"
+            ],
+            "mainEntityOfPage": {
+              "@id": "https://ei-thinzar-win.vercel.app/#website"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://ei-thinzar-win.vercel.app/#website",
+            "url": "https://ei-thinzar-win.vercel.app/",
+            "name": "Ei Thinzar Win Portfolio",
+            "description": "Portfolio of Ei Thinzar Win, a Full-Stack Developer and Networking Engineer in Myanmar building responsive web applications and embedded/IoT projects.",
+            "inLanguage": "en",
+            "author": {
+              "@id": "https://ei-thinzar-win.vercel.app/#person"
+            },
+            "publisher": {
+              "@id": "https://ei-thinzar-win.vercel.app/#person"
+            },
+            "about": {
+              "@id": "https://ei-thinzar-win.vercel.app/#person"
+            }
+          }
         ]
       }
     </script>
@@ -130,34 +190,313 @@
     <title>Ei Thinzar Win | Full-Stack Developer &amp; Networking Engineer</title>
   </head>
   <body>
-    <noscript>
-      <main>
-        <h1>Ei Thinzar Win | Full-Stack Developer &amp; Networking Engineer</h1>
-        <p>
-          I build responsive web applications and explore the intersection of
-          software, networking, and embedded technology. Based in Myanmar, I
-          work with React, TypeScript, Tailwind CSS, Node.js, Express, ESP32,
-          and Arduino.
-        </p>
-        <p>Email: <a href="mailto:eithinxar@gmail.com">eithinxar@gmail.com</a></p>
-        <ul>
-          <li>
-            <a href="https://github.com/wineithinzar41-lang">GitHub profile</a>
-          </li>
-          <li>
-            <a href="https://www.linkedin.com/in/ei-thinzar-win-6a55ab39a"
-              >LinkedIn profile</a
-            >
-          </li>
-          <li>
-            <a href="https://www.facebook.com/share/1AHyMMPyfi/"
-              >Facebook profile</a
-            >
-          </li>
-        </ul>
+    <div id="root">
+      <main class="seo-fallback">
+        <header>
+          <h1>Ei Thinzar Win | Full-Stack Developer &amp; Networking Engineer</h1>
+          <p>
+            I build responsive web applications and explore the intersection of
+            software, networking, and embedded technology. Based in Myanmar, I
+            work with React, TypeScript, Tailwind CSS, Node.js, Express, ESP32,
+            and Arduino.
+          </p>
+          <p>
+            Email:
+            <a href="mailto:eithinxar@gmail.com">eithinxar@gmail.com</a>
+          </p>
+          <ul>
+            <li>
+              <a href="https://github.com/wineithinzar41-lang">GitHub profile</a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/ei-thinzar-win-6a55ab39a"
+                >LinkedIn profile</a
+              >
+            </li>
+            <li>
+              <a href="https://www.facebook.com/share/1AHyMMPyfi/"
+                >Facebook profile</a
+              >
+            </li>
+          </ul>
+        </header>
+
+        <section aria-labelledby="seo-about-heading">
+          <h2 id="seo-about-heading">About Ei Thinzar Win</h2>
+          <p>
+            I am a third-year computer university student passionate about
+            building clean, responsive web applications and hands-on embedded/IoT
+            prototypes. Working primarily with React, TypeScript, Tailwind CSS,
+            and Node.js/Express—alongside hardware tools like ESP32 and
+            Arduino—I enjoy turning ideas into practical, user-friendly projects.
+            My goal is to grow as a versatile software and hardware developer
+            while contributing to impactful real-world products.
+          </p>
+          <p>My main focus areas are:</p>
+          <ul>
+            <li>
+              <strong>Full-Stack Web Development:</strong> Building responsive
+              interfaces and practical server-side applications with React,
+              TypeScript, Tailwind CSS, Node.js, and Express.
+            </li>
+            <li>
+              <strong>Networking &amp; Infrastructure:</strong> Working with the
+              foundations that keep applications connected: routing, switching,
+              addressing, and network troubleshooting.
+            </li>
+            <li>
+              <strong>Embedded Systems &amp; IoT:</strong> Prototyping connected
+              hardware with ESP32, Arduino, and sensors to turn ideas into
+              working physical systems.
+            </li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="seo-education-heading">
+          <h2 id="seo-education-heading">Education</h2>
+          <p>
+            <strong>Computer University</strong> — Major: Computer Technology.
+            Currently in my third year (started 2023; expected graduation 2028),
+            combining academic learning with hands-on web and embedded projects.
+          </p>
+          <p>
+            Relevant learning areas: JavaScript, React, Tailwind CSS, Python,
+            Agentic AI, Node.js, Express, C++, ESP32, and Arduino.
+          </p>
+        </section>
+
+        <section aria-labelledby="seo-experience-heading">
+          <h2 id="seo-experience-heading">Experience</h2>
+          <p>
+            <strong>School Projects Leader</strong> — Leader, 2023–2027
+            (Volunteer / Project Experience). I worked collaboratively with a
+            team as a full-stack developer during a hackathon, and I have
+            hands-on experience building multiple computer technology and
+            hardware projects using ESP32 and Arduino.
+          </p>
+          <ul>
+            <li>
+              Collaborated with a team as a full-stack developer during a
+              hackathon.
+            </li>
+            <li>
+              Built multiple computer technology and hardware projects with ESP32
+              and Arduino.
+            </li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="seo-projects-heading">
+          <h2 id="seo-projects-heading">Projects</h2>
+
+          <article>
+            <h3>Recycle Discovery Platform</h3>
+            <p>
+              <strong>Purpose:</strong> An interactive platform that explores how
+              different waste materials can become useful new products.
+            </p>
+            <p>
+              A multi-page recycling discovery experience built with React,
+              TypeScript, and Tailwind CSS. The app includes a material catalog,
+              product showcases, a process guide, an impact view, and an
+              interactive quiz, along with search, favorites, theming, and
+              English/Myanmar language support.
+            </p>
+            <p>
+              <strong>My role:</strong> Developer and repository author
+            </p>
+            <p>
+              <strong>Technologies:</strong> React, TypeScript, Tailwind CSS,
+              React Router, i18next, Motion
+            </p>
+            <p>
+              <strong>Features:</strong> Browse waste materials and the products
+              they can become; search across materials and products; save
+              favorites for later; recycling process and impact pages;
+              interactive knowledge quiz; English and Myanmar language support;
+              light and dark theme options.
+            </p>
+            <p>
+              <a
+                href="https://github.com/wineithinzar41-lang/recycle-discovery-platform"
+                >Recycle Discovery Platform on GitHub</a
+              >
+            </p>
+          </article>
+
+          <article>
+            <h3>CoffeeShops</h3>
+            <p>
+              <strong>Purpose:</strong> A cozy coffee shop website with a
+              polished UI, interactive menu, and a full e-commerce API behind it.
+            </p>
+            <p>
+              A full-stack coffee shop project with a React and TypeScript client
+              and an Express + MongoDB server. The server exposes
+              authentication, product, and order routes, while the client
+              provides the storefront experience and data visualisation with
+              Recharts.
+            </p>
+            <p>
+              <strong>My role:</strong> Collaborative team project; repository
+              hosted on my GitHub profile
+            </p>
+            <p>
+              <strong>Technologies:</strong> React, TypeScript, Tailwind CSS,
+              Express.js, MongoDB, Axios, Recharts
+            </p>
+            <p>
+              <strong>Features:</strong> Storefront with an interactive menu
+              experience; authentication routes with session support; product
+              catalog API; order placement and personal order history; admin
+              order listing and status updates; charting support with Recharts.
+            </p>
+            <p>
+              <a href="https://github.com/wineithinzar41-lang/CoffeeShops"
+                >CoffeeShops on GitHub</a
+              >
+            </p>
+          </article>
+
+          <article>
+            <h3>FourZero</h3>
+            <p>
+              <strong>Purpose:</strong> A digital wallet concept with
+              authentication, account creation, money transfers, and transaction
+              history.
+            </p>
+            <p>
+              A full-stack wallet concept built with a React and TypeScript
+              client backed by an Express API and Prisma. The interface covers
+              onboarding, login, a send-money flow, history, and settings views.
+            </p>
+            <p>
+              <strong>My role:</strong> Developer and repository author
+            </p>
+            <p>
+              <strong>Technologies:</strong> React, TypeScript, Tailwind CSS,
+              React Query, Axios, Express.js, Prisma
+            </p>
+            <p>
+              <strong>Features:</strong> Login and account creation screens;
+              send-money flow; transaction history view; settings page; Express
+              authentication feature with Prisma backend.
+            </p>
+            <p>
+              <a href="https://github.com/wineithinzar41-lang/FourZero"
+                >FourZero on GitHub</a
+              >
+            </p>
+          </article>
+
+          <article>
+            <h3>Hackathon Fintech Landing</h3>
+            <p>
+              <strong>Purpose:</strong> A hackathon landing experience for a
+              fintech product, with a responsive sidebar and marketing sections.
+            </p>
+            <p>
+              A React and TypeScript landing page created for a hackathon. It
+              combines a responsive sidebar, a fintech-focused hero, and
+              marketing sections using Tailwind CSS, DaisyUI, and Lucide icons.
+            </p>
+            <p>
+              <strong>My role:</strong> Full-stack developer in a hackathon team
+            </p>
+            <p>
+              <strong>Technologies:</strong> React, TypeScript, Tailwind CSS,
+              DaisyUI, Lucide React
+            </p>
+            <p>
+              <strong>Features:</strong> Responsive sidebar navigation; fintech
+              hero and landing-page sections; reusable component structure;
+              mobile-friendly interface.
+            </p>
+            <p>
+              <a href="https://github.com/wineithinzar41-lang/HACKATHON"
+                >Hackathon Fintech Landing on GitHub</a
+              >
+            </p>
+          </article>
+
+          <article>
+            <h3>Mama's Spoon</h3>
+            <p>
+              <strong>Purpose:</strong> An early multi-page restaurant website —
+              my first front-end project, built while learning the fundamentals.
+            </p>
+            <p>
+              A restaurant website with landing, home, menu, about, and detail
+              views. The repository is described as a first project built with
+              HTML, CSS, and JavaScript, and the source has since been organised
+              as a React + Vite application.
+            </p>
+            <p>
+              <strong>My role:</strong> Developer and repository author; first
+              front-end project
+            </p>
+            <p>
+              <strong>Technologies:</strong> HTML, CSS, JavaScript, React, Vite
+            </p>
+            <p>
+              <strong>Features:</strong> Landing and home views; menu and detail
+              views; about page; reusable page components.
+            </p>
+            <p>
+              <a href="https://github.com/wineithinzar41-lang/Mama-s-Spoon"
+                >Mama's Spoon on GitHub</a
+              >
+            </p>
+          </article>
+        </section>
+
+        <section aria-labelledby="seo-skills-heading">
+          <h2 id="seo-skills-heading">Skills</h2>
+          <p>
+            <strong>Full-Stack Development:</strong> JavaScript, TypeScript,
+            React, Tailwind CSS, Node.js, Express.js, REST API.
+          </p>
+          <p>
+            <strong>Hardware &amp; IoT:</strong> ESP32, Arduino, C++.
+          </p>
+          <p>
+            <strong>Advanced:</strong> JavaScript, React, Tailwind CSS, Node.js,
+            Express.js, Python, CSS, TypeScript, HTML, REST API, Git, GitHub, VS
+            Code.
+          </p>
+          <p>
+            <strong>Intermediate:</strong> MySQL, C++, ESP32, Arduino, Agentic
+            AI.
+          </p>
+          <p>
+            <strong>Beginner:</strong> MongoDB, network troubleshooting, DNS,
+            TCP/IP.
+          </p>
+        </section>
+
+        <section aria-labelledby="seo-contact-heading">
+          <h2 id="seo-contact-heading">Contact</h2>
+          <p>
+            Based in Myanmar. Email:
+            <a href="mailto:eithinxar@gmail.com">eithinxar@gmail.com</a>
+          </p>
+          <p>Find me online:</p>
+          <ul>
+            <li>
+              <a href="https://github.com/wineithinzar41-lang">GitHub</a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/ei-thinzar-win-6a55ab39a"
+                >LinkedIn</a
+              >
+            </li>
+            <li>
+              <a href="https://www.facebook.com/share/1AHyMMPyfi/">Facebook</a>
+            </li>
+          </ul>
+        </section>
       </main>
-    </noscript>
-    <div id="root"></div>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
