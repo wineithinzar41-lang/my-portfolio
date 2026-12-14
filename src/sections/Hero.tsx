@@ -191,9 +191,9 @@ export function Hero() {
                 ) : (
                   <img
                     src={profile.photo}
-                    alt="Ei Thinzar Win profile photo"
-                    width={512}
-                    height={512}
+                    alt="Portrait of Ei Thinzar Win, Full-Stack Developer and Networking Engineer"
+                    width={1612}
+                    height={2560}
                     fetchPriority="high"
                     decoding="async"
                     onError={() => setPhotoFailed(true)}
