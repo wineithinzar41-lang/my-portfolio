@@ -191,9 +191,12 @@ export function Hero() {
                 ) : (
                   <img
                     src={profile.photo}
+                    srcSet="/images/profile-512.jpg 512w, /images/profile-768.jpg 768w, /images/profile-1080.jpg 1080w, /images/profile.jpg 1612w"
+                    sizes="(min-width: 1024px) 520px, (min-width: 640px) 440px, 90vw"
                     alt="Portrait of Ei Thinzar Win, Full-Stack Developer and Networking Engineer"
                     width={1612}
                     height={2560}
+                    loading="eager"
                     fetchPriority="high"
                     decoding="async"
                     onError={() => setPhotoFailed(true)}

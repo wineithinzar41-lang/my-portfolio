@@ -71,10 +71,10 @@ Advanced
 JavaScript · TypeScript · React · Tailwind CSS · Node.js · Express.js · Python · HTML · CSS · REST API · Git · GitHub · VS Code
 
 Intermediate
-MySQL · C++ · ESP32 · Arduino · Sensors · Embedded Systems · IoT · MongoDB · Routing & Switching · IP Addressing & Subnetting · DHCP · VLAN
+MySQL · C++ · ESP32 · Arduino · Routing & Switching · IP Addressing & Subnetting · DHCP · VLAN · Sensors · Embedded Systems · IoT · Agentic AI
 
 Beginner
-Agentic AI · DNS · TCP/IP · Network Troubleshooting
+MongoDB · Network Troubleshooting · DNS · TCP/IP
 
 💻 Getting Started
 Follow these steps to run the portfolio locally.

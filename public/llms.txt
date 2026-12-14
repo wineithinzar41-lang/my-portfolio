@@ -1,0 +1,92 @@
+# Ei Thinzar Win
+
+> Full-Stack Developer & Networking Engineer based in Myanmar. This portfolio presents verified information about web development, networking, and embedded/IoT work.
+
+## Profile
+
+- Name: Ei Thinzar Win
+- Professional title: Full-Stack Developer & Networking Engineer
+- Location: Myanmar
+- Website: https://ei-thinzar-win.vercel.app/
+- Email: eithinxar@gmail.com
+- GitHub: https://github.com/wineithinzar41-lang
+- LinkedIn: https://www.linkedin.com/in/ei-thinzar-win-6a55ab39a
+- Facebook: https://www.facebook.com/share/1AHyMMPyfi/
+
+## About
+
+I am a third-year computer university student passionate about building clean, responsive web applications and hands-on embedded/IoT prototypes. Working primarily with React, TypeScript, Tailwind CSS, and Node.js/Express—alongside hardware tools like ESP32 and Arduino—I enjoy turning ideas into practical, user-friendly projects. My goal is to grow as a versatile software and hardware developer while contributing to impactful real-world products.
+
+## Focus areas
+
+- Full-Stack Web Development: Building responsive interfaces and practical server-side applications with React, TypeScript, Tailwind CSS, Node.js, and Express.
+- Networking & Infrastructure: Working with routing, switching, IP addressing, and network troubleshooting.
+- Embedded Systems & IoT: Prototyping connected hardware with ESP32, Arduino, and sensors.
+
+## Education
+
+- Computer University — Computer Technology.
+- Current level: Third Year. Started 2023; expected graduation 2028.
+- Relevant learning areas: JavaScript, React, Tailwind CSS, Python, Agentic AI, Node.js, Express, C++, ESP32, and Arduino.
+
+## Experience
+
+- School Projects Leader — Leader, 2023–2027 (Volunteer / Project Experience).
+- Collaborated with a team as a full-stack developer during a hackathon.
+- Built multiple computer technology and hardware projects with ESP32 and Arduino.
+
+## Projects
+
+### Recycle Discovery Platform
+
+- Purpose: An interactive platform that explores how different waste materials can become useful new products.
+- Technologies: React, TypeScript, Tailwind CSS, React Router, i18next, Motion.
+- Features: Material catalog, product showcases, search, favorites, recycling process and impact pages, an interactive quiz, English/Myanmar language support, and light/dark themes.
+- Role: Developer and repository author.
+- GitHub: https://github.com/wineithinzar41-lang/recycle-discovery-platform
+
+### CoffeeShops
+
+- Purpose: A coffee shop website with a polished UI, interactive menu, and a full e-commerce API.
+- Technologies: React, TypeScript, Tailwind CSS, Express.js, MongoDB, Axios, Recharts.
+- Features: Storefront and interactive menu, authentication routes, product catalog API, order placement and history, admin order management, and charting.
+- Role: Collaborative team project; repository hosted on Ei Thinzar Win's GitHub profile.
+- GitHub: https://github.com/wineithinzar41-lang/CoffeeShops
+
+### FourZero
+
+- Purpose: A digital wallet concept with authentication, account creation, money transfers, and transaction history.
+- Technologies: React, TypeScript, Tailwind CSS, React Query, Axios, Express.js, Prisma.
+- Features: Login and account creation, send-money flow, transaction history, settings, and Express authentication with a Prisma backend.
+- Role: Developer and repository author.
+- GitHub: https://github.com/wineithinzar41-lang/FourZero
+
+### Hackathon Fintech Landing
+
+- Purpose: A hackathon landing experience for a fintech product with a responsive sidebar and marketing sections.
+- Technologies: React, TypeScript, Tailwind CSS, DaisyUI, Lucide React.
+- Features: Responsive sidebar navigation, fintech hero and landing sections, reusable components, and a mobile-friendly interface.
+- Role: Full-stack developer in a hackathon team.
+- GitHub: https://github.com/wineithinzar41-lang/HACKATHON
+
+### Mama's Spoon
+
+- Purpose: An early multi-page restaurant website and first front-end project.
+- Technologies: HTML, CSS, JavaScript, React, Vite.
+- Features: Landing and home views, menu and detail views, an about page, and reusable page components.
+- Role: Developer and repository author; first front-end project.
+- GitHub: https://github.com/wineithinzar41-lang/Mama-s-Spoon
+
+## Technical skills
+
+- Advanced: JavaScript, React, Tailwind CSS, Node.js, Express.js, Python, CSS, TypeScript, HTML, REST API, Git, GitHub, VS Code.
+- Intermediate: MySQL, C++, ESP32, Arduino, Routing & Switching, IP Addressing & Subnetting, DHCP, VLAN, Sensors, Embedded Systems, IoT, Agentic AI.
+- Beginner: MongoDB, Network Troubleshooting, DNS, TCP/IP.
+
+## Sitemap
+
+- https://ei-thinzar-win.vercel.app/sitemap.xml
+
+## Note
+
+This file is a supplementary, human-readable resource for AI systems. It is not a ranking requirement or a guarantee of inclusion in any search or AI answer.
