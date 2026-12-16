@@ -8,7 +8,7 @@ export const education: EducationEntry = {
   expectedGraduation: '2028',
   achievement: 'Hackathon',
   description:
-    'Currently in my third year of Computer Technology studies, combining academic learning with hands-on web and embedded projects.',
+    'Currently in my third year of Computer Technology studies at Computer University, combining academic learning with hands-on web and embedded projects.',
   learningAreas: [
     'JavaScript',
     'React',

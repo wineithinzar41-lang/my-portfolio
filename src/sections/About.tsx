@@ -25,7 +25,7 @@ export function About() {
         <div className="grid gap-12 lg:grid-cols-[0.92fr_1.08fr] lg:gap-16">
           <Reveal>
             <SectionHeading
-              eyebrow="About me"
+              eyebrow="About Ei Thinzar Win"
               title={
                 <>
                   A developer building{' '}
