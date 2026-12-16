@@ -58,25 +58,22 @@ export function Hero() {
             </span>
           </motion.div>
 
-          <motion.p
-            {...fadeUp}
-            transition={{ duration: 0.55, delay: 0.05, ease: 'easeOut' }}
-            className="mt-7 text-sm font-medium tracking-[-0.01em] text-muted-strong sm:text-base"
-          >
-            Hi, I&apos;m{' '}
-            <span className="font-semibold text-text">{profile.name}</span>.
-          </motion.p>
-
           <motion.h1
             {...fadeUp}
-            transition={{ duration: 0.65, delay: 0.1, ease: 'easeOut' }}
-            className="mt-3 max-w-2xl text-balance font-display text-[2.55rem] font-semibold leading-[0.99] tracking-[-0.05em] text-text sm:text-[3.4rem] lg:text-[4.1rem]"
+            transition={{ duration: 0.65, delay: 0.05, ease: 'easeOut' }}
+            className="mt-7 max-w-2xl"
           >
-            Building{' '}
-            <span className="text-gradient">Digital Experiences</span>{' '}
-            <span className="text-muted-strong">&amp;</span>{' '}
-            <span className="font-serif font-normal italic tracking-[-0.01em] text-accent-soft">
-              Connecting Ideas.
+            <span className="block text-sm font-medium tracking-[-0.01em] text-muted-strong sm:text-base">
+              Hi, I&apos;m{' '}
+              <span className="font-semibold text-text">{profile.name}</span>.
+            </span>
+            <span className="mt-3 block text-balance font-display text-[2.55rem] font-semibold leading-[0.99] tracking-[-0.05em] text-text sm:text-[3.4rem] lg:text-[4.1rem]">
+              Building{' '}
+              <span className="text-gradient">Digital Experiences</span>{' '}
+              <span className="text-muted-strong">&amp;</span>{' '}
+              <span className="font-serif font-normal italic tracking-[-0.01em] text-accent-soft">
+                Connecting Ideas.
+              </span>
             </span>
           </motion.h1>
         </div>

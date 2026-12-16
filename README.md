@@ -106,6 +106,7 @@ Email: eithinxar@gmail.com
 GitHub: wineithinzar41-lang
 LinkedIn: Connect with me
 Facebook: Visit my profile
+My Portfolio: ei-thinzar-win.vercel.app
 🎯 My Goal
 To become a versatile Full-Stack Developer and Networking Engineer by continuously improving my software development skills, exploring emerging technologies, and building meaningful hardware and IoT solutions.
 

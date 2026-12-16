@@ -65,7 +65,7 @@ export function ProjectCover({ project, className = '' }: ProjectCoverProps) {
   return (
     <div
       role="img"
-      aria-label={`${project.name} — abstract cover artwork`}
+      aria-label={`${project.name} project cover — ${project.category} project built with ${project.tech.slice(0, 3).join(', ')}`}
       className={`relative aspect-[16/10] overflow-hidden ${className}`}
       style={{ background: theme.background }}
     >
