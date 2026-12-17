@@ -166,7 +166,7 @@ export function Navbar({ basePath = '' }: NavbarProps) {
             <a
               href={profile.github}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               aria-label="GitHub profile (opens in a new tab)"
               className="hidden h-10 w-10 items-center justify-center rounded-full border border-line bg-card/60 text-muted transition-colors hover:border-accent/50 hover:text-text xl:inline-flex"
             >

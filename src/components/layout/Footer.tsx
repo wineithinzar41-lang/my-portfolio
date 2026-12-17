@@ -61,6 +61,14 @@ export function Footer({ basePath = '' }: FooterProps) {
                   </a>
                 </li>
               ))}
+              <li>
+                <a
+                  href="/about/"
+                  className="text-sm text-muted transition-colors hover:text-text"
+                >
+                  Full About page
+                </a>
+              </li>
             </ul>
           </nav>
 

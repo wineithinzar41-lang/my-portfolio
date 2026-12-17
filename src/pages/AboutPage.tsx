@@ -84,11 +84,12 @@ export function AboutPage() {
                   />
                   About Ei Thinzar Win
                 </p>
-                <h1 className="mt-5 text-balance font-display text-4xl font-semibold leading-[1.05] tracking-[-0.04em] text-text sm:text-5xl lg:text-[3.6rem]">
-                  A developer building{' '}
+                <h1 className="mt-5 text-balance font-display text-3xl font-semibold leading-[1.08] tracking-[-0.035em] text-text sm:text-4xl lg:text-[3.2rem]">
+                  Ei Thinzar Win —{' '}
                   <span className="font-serif font-normal italic tracking-[-0.01em] text-accent-soft">
-                    across the stack.
-                  </span>
+                    Full-Stack Developer &amp; Networking Engineer
+                  </span>{' '}
+                  in Myanmar
                 </h1>
                 <p className="mt-5 max-w-xl text-pretty text-[15px] leading-[1.85] text-muted-strong">
                   {profile.intro}
@@ -268,6 +269,22 @@ export function AboutPage() {
                 )
               })}
             </div>
+
+            <Reveal className="mt-4">
+              <div className="rounded-2xl border border-line bg-card/40 p-6 sm:p-7">
+                <h3 className="text-base font-semibold tracking-[-0.015em] text-text">
+                  Career goals
+                </h3>
+                <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted">
+                  My goal is to become a versatile Full-Stack Developer and
+                  Networking Engineer by continuously improving my software
+                  development skills, exploring emerging technologies, and
+                  building meaningful hardware and IoT solutions. I am open to
+                  collaboration and learning opportunities that help me
+                  contribute to practical, real-world projects.
+                </p>
+              </div>
+            </Reveal>
           </Container>
         </section>
 
@@ -668,7 +685,7 @@ export function AboutPage() {
                       <a
                         href={profile.github}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel="me noopener noreferrer"
                         className="inline-flex items-center gap-2 font-medium text-text transition-colors hover:text-accent-soft"
                       >
                         GitHub — wineithinzar41-lang
@@ -679,7 +696,7 @@ export function AboutPage() {
                       <a
                         href={profile.linkedin}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel="me noopener noreferrer"
                         className="inline-flex items-center gap-2 font-medium text-text transition-colors hover:text-accent-soft"
                       >
                         LinkedIn — Ei Thinzar Win
@@ -690,7 +707,7 @@ export function AboutPage() {
                       <a
                         href={profile.facebook}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel="me noopener noreferrer"
                         className="inline-flex items-center gap-2 font-medium text-text transition-colors hover:text-accent-soft"
                       >
                         Facebook — Ei Thinzar Win

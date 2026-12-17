@@ -9,9 +9,6 @@ interface ProjectCardProps {
 }
 
 export function ProjectCard({ project, onViewDetails }: ProjectCardProps) {
-  const visibleTech = project.tech.slice(0, 4)
-  const extraTech = project.tech.length - visibleTech.length
-
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-card/40 transition-all duration-300 hover:-translate-y-1 hover:border-accent/35 hover:bg-card/60 hover:shadow-[var(--shadow-card)]">
       <div className="overflow-hidden border-b border-line">
@@ -27,7 +24,7 @@ export function ProjectCard({ project, onViewDetails }: ProjectCardProps) {
         </h3>
 
         <p className="mt-2.5 line-clamp-3 text-sm leading-relaxed text-muted">
-          {project.description}
+          {project.about}
         </p>
 
         <p className="mt-2 text-[11px] leading-relaxed text-muted-strong">
@@ -36,7 +33,7 @@ export function ProjectCard({ project, onViewDetails }: ProjectCardProps) {
         </p>
 
         <div className="mt-4 flex flex-wrap gap-1.5">
-          {visibleTech.map((tech) => (
+          {project.tech.map((tech) => (
             <span
               key={tech}
               className="rounded-md border border-line bg-surface/80 px-2 py-1 text-[10px] font-medium text-muted"
@@ -44,11 +41,6 @@ export function ProjectCard({ project, onViewDetails }: ProjectCardProps) {
               {tech}
             </span>
           ))}
-          {extraTech > 0 ? (
-            <span className="rounded-md border border-line bg-surface/80 px-2 py-1 text-[10px] font-medium text-muted">
-              +{extraTech}
-            </span>
-          ) : null}
         </div>
 
         <div className="mt-auto flex items-center gap-2 pt-5">

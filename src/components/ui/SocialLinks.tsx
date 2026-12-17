@@ -38,7 +38,7 @@ export function SocialLinks({
             <a
               href={link.href}
               {...(external
-                ? { target: '_blank', rel: 'noopener noreferrer' }
+                ? { target: '_blank', rel: 'me noopener noreferrer' }
                 : {})}
               aria-label={
                 variant === 'icon'

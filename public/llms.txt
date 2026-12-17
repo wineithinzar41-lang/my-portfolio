@@ -33,6 +33,11 @@ I'm Ei Thinzar Win, a Full-Stack Developer and Networking Engineer based in Myan
 - Networking & Infrastructure: Working with routing, switching, IP addressing, and network troubleshooting.
 - Embedded Systems & IoT: Prototyping connected hardware with ESP32, Arduino, and sensors.
 
+## Career goals
+
+- To become a versatile Full-Stack Developer and Networking Engineer by continuously improving my software development skills, exploring emerging technologies, and building meaningful hardware and IoT solutions.
+- Open to collaboration and learning opportunities that contribute to practical, real-world projects.
+
 ## Education
 
 - Institution: Computer University
