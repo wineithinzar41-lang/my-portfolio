@@ -7,7 +7,11 @@ import { Container } from './Container'
 
 const currentYear = new Date().getFullYear()
 
-export function Footer() {
+interface FooterProps {
+  basePath?: string
+}
+
+export function Footer({ basePath = '' }: FooterProps) {
   return (
     <footer className="relative border-t border-line bg-bg-soft">
       <div
@@ -18,7 +22,7 @@ export function Footer() {
         <div className="grid gap-10 md:grid-cols-[1.5fr_1fr_1fr] md:gap-12">
           <div className="max-w-sm">
             <a
-              href="#home"
+              href={`${basePath}#home`}
               className="inline-flex items-center gap-2.5"
               aria-label={`${profile.name} — back to home`}
             >
@@ -50,7 +54,7 @@ export function Footer() {
               {navItems.map((item) => (
                 <li key={item.id}>
                   <a
-                    href={`#${item.id}`}
+                    href={`${basePath}#${item.id}`}
                     className="text-sm text-muted transition-colors hover:text-text"
                   >
                     {item.label}
@@ -82,7 +86,7 @@ export function Footer() {
               Built with React, TypeScript &amp; Tailwind CSS.
             </p>
             <a
-              href="#home"
+              href={`${basePath}#home`}
               aria-label="Back to top"
               className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-line bg-card/60 text-muted transition-colors hover:border-accent/50 hover:text-text"
             >

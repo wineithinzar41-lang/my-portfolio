@@ -7,6 +7,7 @@ import {
 import { experience } from '../data/experience'
 import { Container } from '../components/layout/Container'
 import { Reveal } from '../components/ui/Reveal'
+import { SectionCrossLinks } from '../components/ui/SectionCrossLinks'
 import { SectionHeading } from '../components/ui/SectionHeading'
 
 export function Experience() {
@@ -115,6 +116,16 @@ export function Experience() {
             ))}
           </div>
         </div>
+
+        <SectionCrossLinks
+          ariaLabel="Related sections from Experience"
+          links={[
+            { href: '#education', label: 'Education' },
+            { href: '#projects', label: 'Projects' },
+            { href: '#skills', label: 'Skills' },
+            { href: '#about', label: 'About' },
+          ]}
+        />
       </Container>
     </section>
   )

@@ -11,6 +11,7 @@ import { Container } from '../components/layout/Container'
 import { ProjectCard } from '../components/projects/ProjectCard'
 import { ProjectModal } from '../components/projects/ProjectModal'
 import { Reveal } from '../components/ui/Reveal'
+import { SectionCrossLinks } from '../components/ui/SectionCrossLinks'
 import { SectionHeading } from '../components/ui/SectionHeading'
 
 export function Projects() {
@@ -148,6 +149,16 @@ export function Projects() {
         )}
 
         <ProjectModal project={selected} onClose={closeModal} />
+
+        <SectionCrossLinks
+          ariaLabel="Related sections from Projects"
+          links={[
+            { href: '#skills', label: 'Skills' },
+            { href: '#education', label: 'Education' },
+            { href: '#experience', label: 'Experience' },
+            { href: '#about', label: 'About' },
+          ]}
+        />
       </Container>
     </section>
   )

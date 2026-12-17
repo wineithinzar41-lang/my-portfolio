@@ -2,6 +2,7 @@ import { Award, CalendarDays, GraduationCap } from 'lucide-react'
 import { education } from '../data/education'
 import { Container } from '../components/layout/Container'
 import { Reveal } from '../components/ui/Reveal'
+import { SectionCrossLinks } from '../components/ui/SectionCrossLinks'
 import { SectionHeading } from '../components/ui/SectionHeading'
 
 export function Education() {
@@ -156,6 +157,16 @@ export function Education() {
             </div>
           </div>
         </Reveal>
+
+        <SectionCrossLinks
+          ariaLabel="Related sections from Education"
+          links={[
+            { href: '#experience', label: 'Experience' },
+            { href: '#projects', label: 'Projects' },
+            { href: '#skills', label: 'Skills' },
+            { href: '#about', label: 'About' },
+          ]}
+        />
       </Container>
     </section>
   )

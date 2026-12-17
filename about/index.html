@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f7f6f2" />
+    <script>
+      ;(function () {
+        var key = 'portfolio-theme'
+        var dark = window.matchMedia('(prefers-color-scheme: dark)').matches
+        try {
+          var stored = window.localStorage.getItem(key)
+          if (stored === 'dark') dark = true
+          else if (stored === 'light') dark = false
+        } catch (error) {}
+        var root = document.documentElement
+        root.classList.toggle('dark', dark)
+        root.style.colorScheme = dark ? 'dark' : 'light'
+        var meta = document.querySelector('meta[name="theme-color"]')
+        if (meta) meta.setAttribute('content', dark ? '#07070a' : '#f7f6f2')
+      })()
+    </script>
+    <style>
+      html {
+        background-color: #f7f6f2;
+        color-scheme: light;
+      }
+      html.dark {
+        background-color: #07070a;
+        color-scheme: dark;
+      }
+      .seo-fallback {
+        max-width: 72rem;
+        margin: 0 auto;
+        padding: 2rem 1.25rem;
+        color: #1a1a1a;
+        font-family: system-ui, sans-serif;
+        line-height: 1.65;
+      }
+      html.dark .seo-fallback {
+        color: #f2f2f2;
+      }
+      .seo-fallback h1 {
+        margin: 0 0 1rem;
+        font-size: 1.75rem;
+        line-height: 1.2;
+      }
+      .seo-fallback h2 {
+        margin: 2rem 0 0.75rem;
+        font-size: 1.3rem;
+        line-height: 1.3;
+      }
+      .seo-fallback h3 {
+        margin: 1.25rem 0 0.5rem;
+        font-size: 1.05rem;
+      }
+      .seo-fallback p,
+      .seo-fallback li {
+        margin: 0.5rem 0;
+      }
+      .seo-fallback ul {
+        padding-left: 1.25rem;
+      }
+      .seo-fallback a {
+        color: inherit;
+      }
+    </style>
+    <meta
+      name="description"
+      content="About Ei Thinzar Win, a Full-Stack Developer & Networking Engineer based in Myanmar and a third-year Computer Technology student at Computer University. Education, experience, projects, skills, and official profiles."
+    />
+    <meta name="author" content="Ei Thinzar Win" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="google-site-verification" content="GXawOuq1JDysJOZss4xWEBbXNRevyJdyV44-5AfVeoQ" />
+    <link rel="canonical" href="https://ei-thinzar-win.vercel.app/about/" />
+    <link rel="me" href="https://github.com/wineithinzar41-lang" />
+    <link
+      rel="me"
+      href="https://www.linkedin.com/in/ei-thinzar-win-6a55ab39a"
+    />
+    <link rel="me" href="https://www.facebook.com/share/1AHyMMPyfi/" />
+
+    <meta property="og:site_name" content="Ei Thinzar Win" />
+    <meta
+      property="og:title"
+      content="About Ei Thinzar Win | Full-Stack Developer & Networking Engineer"
+    />
+    <meta
+      property="og:description"
+      content="About Ei Thinzar Win, a Full-Stack Developer & Networking Engineer based in Myanmar and a third-year Computer Technology student at Computer University."
+    />
+    <meta property="og:type" content="profile" />
+    <meta property="og:url" content="https://ei-thinzar-win.vercel.app/about/" />
+    <meta property="profile:first_name" content="Ei Thinzar Win" />
+    <meta
+      property="og:image"
+      content="https://ei-thinzar-win.vercel.app/images/profile.jpg"
+    />
+    <meta
+      property="og:image:secure_url"
+      content="https://ei-thinzar-win.vercel.app/images/profile.jpg"
+    />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1612" />
+    <meta property="og:image:height" content="2560" />
+    <meta
+      property="og:image:alt"
+      content="Portrait of Ei Thinzar Win, Full-Stack Developer and Networking Engineer"
+    />
+    <meta property="og:locale" content="en_US" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="About Ei Thinzar Win | Full-Stack Developer & Networking Engineer"
+    />
+    <meta
+      name="twitter:description"
+      content="About Ei Thinzar Win, a Full-Stack Developer & Networking Engineer based in Myanmar and a third-year Computer Technology student at Computer University."
+    />
+    <meta
+      name="twitter:image"
+      content="https://ei-thinzar-win.vercel.app/images/profile.jpg"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Portrait of Ei Thinzar Win, Full-Stack Developer and Networking Engineer"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://ei-thinzar-win.vercel.app/#website",
+            "url": "https://ei-thinzar-win.vercel.app/",
+            "name": "Ei Thinzar Win",
+            "alternateName": "Ei Thinzar Win Portfolio",
+            "description": "Portfolio of Ei Thinzar Win, a Full-Stack Developer and Networking Engineer in Myanmar building responsive web applications and embedded/IoT projects.",
+            "inLanguage": "en",
+            "author": {
+              "@id": "https://ei-thinzar-win.vercel.app/#person"
+            },
+            "publisher": {
+              "@id": "https://ei-thinzar-win.vercel.app/#person"
+            },
+            "about": {
+              "@id": "https://ei-thinzar-win.vercel.app/#person"
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://ei-thinzar-win.vercel.app/#person",
+            "name": "Ei Thinzar Win",
+            "jobTitle": "Full-Stack Developer & Networking Engineer",
+            "description": "Full-Stack Developer and Networking Engineer in Myanmar building responsive web applications and hands-on embedded/IoT projects with React, TypeScript, and Node.js.",
+            "url": "https://ei-thinzar-win.vercel.app/",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://ei-thinzar-win.vercel.app/images/profile.jpg",
+              "width": 1612,
+              "height": 2560,
+              "caption": "Portrait of Ei Thinzar Win, Full-Stack Developer and Networking Engineer"
+            },
+            "email": "eithinxar@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "Myanmar"
+            },
+            "affiliation": {
+              "@type": "CollegeOrUniversity",
+              "name": "Computer University"
+            },
+            "hasOccupation": {
+              "@type": "Occupation",
+              "name": "Full-Stack Developer & Networking Engineer"
+            },
+            "sameAs": [
+              "https://github.com/wineithinzar41-lang",
+              "https://www.linkedin.com/in/ei-thinzar-win-6a55ab39a",
+              "https://www.facebook.com/share/1AHyMMPyfi/"
+            ],
+            "knowsAbout": [
+              "Full-stack web development",
+              "React",
+              "TypeScript",
+              "JavaScript",
+              "Tailwind CSS",
+              "Node.js",
+              "Express",
+              "REST API",
+              "Networking",
+              "Routing and switching",
+              "TCP/IP",
+              "DHCP",
+              "VLAN",
+              "Python",
+              "C++",
+              "MySQL",
+              "MongoDB",
+              "Git",
+              "ESP32",
+              "Arduino",
+              "Embedded systems",
+              "Internet of Things"
+            ],
+            "mainEntityOfPage": {
+              "@id": "https://ei-thinzar-win.vercel.app/#profilepage"
+            }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://ei-thinzar-win.vercel.app/about/#webpage",
+            "url": "https://ei-thinzar-win.vercel.app/about/",
+            "name": "About Ei Thinzar Win | Full-Stack Developer & Networking Engineer",
+            "description": "Detailed About page for Ei Thinzar Win, a Full-Stack Developer and Networking Engineer in Myanmar and a third-year Computer Technology student at Computer University.",
+            "inLanguage": "en",
+            "dateModified": "2026-12-17",
+            "isPartOf": {
+              "@id": "https://ei-thinzar-win.vercel.app/#website"
+            },
+            "about": {
+              "@id": "https://ei-thinzar-win.vercel.app/#person"
+            },
+            "mainEntity": {
+              "@id": "https://ei-thinzar-win.vercel.app/#person"
+            },
+            "breadcrumb": {
+              "@id": "https://ei-thinzar-win.vercel.app/about/#breadcrumb"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://ei-thinzar-win.vercel.app/about/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://ei-thinzar-win.vercel.app/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "About",
+                "item": "https://ei-thinzar-win.vercel.app/about/"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <title>About Ei Thinzar Win | Full-Stack Developer &amp; Networking Engineer</title>
+  </head>
+  <body>
+    <div id="root">
+      <main class="seo-fallback">
+        <nav aria-label="Breadcrumb">
+          <a href="/">Home</a> / <span>About</span>
+        </nav>
+        <header>
+          <h1>About Ei Thinzar Win</h1>
+          <p>
+            I&apos;m <strong>Ei Thinzar Win</strong>, a Full-Stack Developer and
+            Networking Engineer based in Myanmar and a third-year Computer
+            Technology student at Computer University. I build responsive web
+            applications and hands-on embedded/IoT prototypes.
+          </p>
+          <p>
+            This is the official detailed About page for my personal portfolio
+            at
+            <a href="https://ei-thinzar-win.vercel.app/"
+              >https://ei-thinzar-win.vercel.app/</a
+            >.
+          </p>
+        </header>
+
+        <section aria-labelledby="seo-identity-heading">
+          <h2 id="seo-identity-heading">Professional identity</h2>
+          <ul>
+            <li><strong>Full name:</strong> Ei Thinzar Win</li>
+            <li>
+              <strong>Professional title:</strong> Full-Stack Developer &amp;
+              Networking Engineer
+            </li>
+            <li><strong>Location:</strong> Myanmar</li>
+            <li>
+              <strong>Email:</strong>
+              <a href="mailto:eithinxar@gmail.com">eithinxar@gmail.com</a>
+            </li>
+            <li>
+              <strong>Website:</strong>
+              <a href="https://ei-thinzar-win.vercel.app/"
+                >https://ei-thinzar-win.vercel.app/</a
+              >
+            </li>
+            <li>
+              <strong>Education:</strong> Third Year, Computer Technology,
+              Computer University (started 2023; expected graduation 2028)
+            </li>
+            <li>
+              <strong>Experience:</strong> School Projects Leader — Leader,
+              2023–2027 (Volunteer / Project Experience)
+            </li>
+            <li>
+              <strong>Focus:</strong> Full-stack web development, networking
+              &amp; infrastructure, and embedded systems &amp; IoT
+            </li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="seo-about-heading">
+          <h2 id="seo-about-heading">Background</h2>
+          <p>
+            I&apos;m Ei Thinzar Win, a Full-Stack Developer and Networking
+            Engineer based in Myanmar and a third-year computer university
+            student passionate about building clean, responsive web applications
+            and hands-on embedded/IoT prototypes. Working primarily with React,
+            TypeScript, Tailwind CSS, and Node.js/Express—alongside hardware
+            tools like ESP32 and Arduino—I enjoy turning ideas into practical,
+            user-friendly projects. My goal is to grow as a versatile software
+            and hardware developer while contributing to impactful real-world
+            products.
+          </p>
+
+          <h3>Focus areas</h3>
+          <ul>
+            <li>
+              <strong>Full-Stack Web Development:</strong> Building responsive
+              interfaces and practical server-side applications with React,
+              TypeScript, Tailwind CSS, Node.js, and Express.
+            </li>
+            <li>
+              <strong>Networking &amp; Infrastructure:</strong> Working with the
+              foundations that keep applications connected: routing, switching,
+              addressing, and network troubleshooting.
+            </li>
+            <li>
+              <strong>Embedded Systems &amp; IoT:</strong> Prototyping connected
+              hardware with ESP32, Arduino, and sensors to turn ideas into
+              working physical systems.
+            </li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="seo-education-heading">
+          <h2 id="seo-education-heading">Education</h2>
+          <p>
+            <strong>Computer University</strong> — Major: Computer Technology.
+            Currently in my third year (started 2023; expected graduation 2028),
+            combining academic learning with hands-on web and embedded projects.
+            Achievement: Hackathon.
+          </p>
+          <p>
+            Relevant learning areas: JavaScript, React, Tailwind CSS, Python,
+            Agentic AI, Node.js, Express, C++, ESP32, and Arduino.
+          </p>
+          <p>
+            <a href="/#education">View the Education section on the portfolio</a>.
+          </p>
+        </section>
+
+        <section aria-labelledby="seo-experience-heading">
+          <h2 id="seo-experience-heading">Experience</h2>
+          <p>
+            <strong>School Projects Leader</strong> — Leader, 2023–2027
+            (Volunteer / Project Experience). This is collaborative project
+            experience, not a corporate role — built around team projects,
+            hackathons, and hands-on hardware work.
+          </p>
+          <ul>
+            <li>
+              Collaborated with a team as a full-stack developer during a
+              hackathon.
+            </li>
+            <li>
+              Built multiple computer technology and hardware projects with
+              ESP32 and Arduino.
+            </li>
+          </ul>
+          <p>
+            <a href="/#experience"
+              >View the Experience section on the portfolio</a
+            >.
+          </p>
+        </section>
+
+        <section aria-labelledby="seo-projects-heading">
+          <h2 id="seo-projects-heading">Projects</h2>
+          <p>
+            Verified public repositories from my GitHub profile. Every project
+            links directly to its source.
+          </p>
+
+          <article>
+            <h3>Recycle Discovery Platform</h3>
+            <p>
+              An interactive platform that explores how different waste
+              materials can become useful new products. Built with React,
+              TypeScript, Tailwind CSS, React Router, i18next, and Motion.
+            </p>
+            <p><strong>My role:</strong> Developer and repository author</p>
+            <p>
+              <a
+                href="https://github.com/wineithinzar41-lang/recycle-discovery-platform"
+                >Recycle Discovery Platform on GitHub</a
+              >
+            </p>
+          </article>
+
+          <article>
+            <h3>CoffeeShops</h3>
+            <p>
+              A full-stack coffee shop project with a React and TypeScript client
+              and an Express + MongoDB server, covering authentication, product
+              catalog, orders, and charting with Recharts.
+            </p>
+            <p>
+              <strong>My role:</strong> Collaborative team project; repository
+              hosted on my GitHub profile
+            </p>
+            <p>
+              <a href="https://github.com/wineithinzar41-lang/CoffeeShops"
+                >CoffeeShops on GitHub</a
+              >
+            </p>
+          </article>
+
+          <article>
+            <h3>FourZero</h3>
+            <p>
+              A full-stack digital wallet concept built with a React and
+              TypeScript client backed by an Express API and Prisma, covering
+              onboarding, login, send-money, history, and settings views.
+            </p>
+            <p><strong>My role:</strong> Developer and repository author</p>
+            <p>
+              <a href="https://github.com/wineithinzar41-lang/FourZero"
+                >FourZero on GitHub</a
+              >
+            </p>
+          </article>
+
+          <article>
+            <h3>Hackathon Fintech Landing</h3>
+            <p>
+              A React and TypeScript landing page created for a hackathon, with
+              a responsive sidebar, a fintech-focused hero, and marketing
+              sections using Tailwind CSS, DaisyUI, and Lucide icons.
+            </p>
+            <p>
+              <strong>My role:</strong> Full-stack developer in a hackathon team
+            </p>
+            <p>
+              <a href="https://github.com/wineithinzar41-lang/HACKATHON"
+                >Hackathon Fintech Landing on GitHub</a
+              >
+            </p>
+          </article>
+
+          <article>
+            <h3>Mama&apos;s Spoon</h3>
+            <p>
+              An early multi-page restaurant website and my first front-end
+              project, built while learning the fundamentals with HTML, CSS, and
+              JavaScript, later organised as a React + Vite application.
+            </p>
+            <p>
+              <strong>My role:</strong> Developer and repository author; first
+              front-end project
+            </p>
+            <p>
+              <a href="https://github.com/wineithinzar41-lang/Mama-s-Spoon"
+                >Mama&apos;s Spoon on GitHub</a
+              >
+            </p>
+          </article>
+
+          <p>
+            My embedded work with ESP32 and Arduino is hands-on project
+            experience. No public repository for that work is listed yet, so it
+            is described under Experience rather than Projects.
+          </p>
+          <p>
+            <a href="/#projects">View the Projects section on the portfolio</a>.
+          </p>
+        </section>
+
+        <section aria-labelledby="seo-skills-heading">
+          <h2 id="seo-skills-heading">Skills</h2>
+          <p>Self-reported proficiency grouped by level.</p>
+          <p>
+            <strong>Advanced:</strong> JavaScript, React, Tailwind CSS, Node.js,
+            Express.js, Python, CSS, TypeScript, HTML, REST API, Git, GitHub, VS
+            Code.
+          </p>
+          <p>
+            <strong>Intermediate:</strong> MySQL, C++, ESP32, Arduino, Routing
+            &amp; Switching, IP Addressing &amp; Subnetting, DHCP, VLAN,
+            Sensors, Embedded Systems, IoT, Agentic AI.
+          </p>
+          <p>
+            <strong>Beginner:</strong> MongoDB, Network Troubleshooting, DNS,
+            TCP/IP.
+          </p>
+          <p>
+            <a href="/#skills">View the Skills section on the portfolio</a>.
+          </p>
+        </section>
+
+        <section aria-labelledby="seo-contact-heading">
+          <h2 id="seo-contact-heading">Official profiles and contact</h2>
+          <ul>
+            <li>
+              Email:
+              <a href="mailto:eithinxar@gmail.com">eithinxar@gmail.com</a>
+            </li>
+            <li>
+              GitHub:
+              <a href="https://github.com/wineithinzar41-lang"
+                >https://github.com/wineithinzar41-lang</a
+              >
+            </li>
+            <li>
+              LinkedIn:
+              <a href="https://www.linkedin.com/in/ei-thinzar-win-6a55ab39a"
+                >https://www.linkedin.com/in/ei-thinzar-win-6a55ab39a</a
+              >
+            </li>
+            <li>
+              Facebook:
+              <a href="https://www.facebook.com/share/1AHyMMPyfi/"
+                >https://www.facebook.com/share/1AHyMMPyfi/</a
+              >
+            </li>
+          </ul>
+          <p>
+            All information on this page is based on my own projects,
+            coursework, and experience. No degrees, certifications, or
+            employment beyond what is listed here are claimed.
+          </p>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/src/about-main.tsx"></script>
+  </body>
+</html>

@@ -1,17 +1,27 @@
 # Ei Thinzar Win
 
-> Full-Stack Developer & Networking Engineer based in Myanmar. This portfolio presents verified information about web development, networking, and embedded/IoT work.
+> Full-Stack Developer & Networking Engineer based in Myanmar. This is the official personal portfolio of Ei Thinzar Win, presenting factual information about web development, networking, education, and embedded/IoT project work.
 
 ## Profile
 
-- Name: Ei Thinzar Win
+- Full name: Ei Thinzar Win
 - Professional title: Full-Stack Developer & Networking Engineer
 - Location: Myanmar
-- Website: https://ei-thinzar-win.vercel.app/
+- Official website: https://ei-thinzar-win.vercel.app/
+- Detailed About page: https://ei-thinzar-win.vercel.app/about/
 - Email: eithinxar@gmail.com
 - GitHub: https://github.com/wineithinzar41-lang
 - LinkedIn: https://www.linkedin.com/in/ei-thinzar-win-6a55ab39a
 - Facebook: https://www.facebook.com/share/1AHyMMPyfi/
+
+## Official profile links
+
+- Portfolio: https://ei-thinzar-win.vercel.app/
+- About page: https://ei-thinzar-win.vercel.app/about/
+- GitHub: https://github.com/wineithinzar41-lang
+- LinkedIn: https://www.linkedin.com/in/ei-thinzar-win-6a55ab39a
+- Facebook: https://www.facebook.com/share/1AHyMMPyfi/
+- Email: mailto:eithinxar@gmail.com
 
 ## About
 
@@ -25,15 +35,21 @@ I'm Ei Thinzar Win, a Full-Stack Developer and Networking Engineer based in Myan
 
 ## Education
 
-- Computer University — Computer Technology.
-- Current level: Third Year. Started 2023; expected graduation 2028.
-- Relevant learning areas: JavaScript, React, Tailwind CSS, Python, Agentic AI, Node.js, Express, C++, ESP32, and Arduino.
+- Institution: Computer University
+- Major: Computer Technology
+- Current level: Third Year
+- Started: 2023
+- Expected graduation: 2028
+- Achievement listed on portfolio: Hackathon
+- Relevant learning areas: JavaScript, React, Tailwind CSS, Python, Agentic AI, Node.js, Express, C++, ESP32, and Arduino
 
 ## Experience
 
-- School Projects Leader — Leader, 2023–2027 (Volunteer / Project Experience).
+- School Projects Leader — Leader, 2023–2027 (Volunteer / Project Experience)
+- Collaborative project experience, not a corporate role — built around team projects, hackathons, and hands-on hardware work.
 - Collaborated with a team as a full-stack developer during a hackathon.
 - Built multiple computer technology and hardware projects with ESP32 and Arduino.
+- Technologies: React, Tailwind CSS, Node.js, Express, MySQL, ESP32, Arduino.
 
 ## Projects
 
@@ -77,16 +93,33 @@ I'm Ei Thinzar Win, a Full-Stack Developer and Networking Engineer based in Myan
 - Role: Developer and repository author; first front-end project.
 - GitHub: https://github.com/wineithinzar41-lang/Mama-s-Spoon
 
+Note: Embedded work with ESP32 and Arduino is hands-on project experience. No public repository for that work is listed yet, so it is described under Experience rather than Projects.
+
 ## Technical skills
+
+Self-reported proficiency grouped by level:
 
 - Advanced: JavaScript, React, Tailwind CSS, Node.js, Express.js, Python, CSS, TypeScript, HTML, REST API, Git, GitHub, VS Code.
 - Intermediate: MySQL, C++, ESP32, Arduino, Routing & Switching, IP Addressing & Subnetting, DHCP, VLAN, Sensors, Embedded Systems, IoT, Agentic AI.
 - Beginner: MongoDB, Network Troubleshooting, DNS, TCP/IP.
 
-## Sitemap
+## Portfolio pages and sections
 
-- https://ei-thinzar-win.vercel.app/sitemap.xml
+- Home / profile: https://ei-thinzar-win.vercel.app/
+- Detailed About page: https://ei-thinzar-win.vercel.app/about/
+- About overview: https://ei-thinzar-win.vercel.app/#about
+- Education: https://ei-thinzar-win.vercel.app/#education
+- Experience: https://ei-thinzar-win.vercel.app/#experience
+- Projects: https://ei-thinzar-win.vercel.app/#projects
+- Skills: https://ei-thinzar-win.vercel.app/#skills
+- Contact: https://ei-thinzar-win.vercel.app/#contact
+
+## Machine-readable resources
+
+- Sitemap: https://ei-thinzar-win.vercel.app/sitemap.xml
+- Robots: https://ei-thinzar-win.vercel.app/robots.txt
+- Structured data: Person, WebSite, ProfilePage, and BreadcrumbList JSON-LD are embedded on the home and About pages.
 
 ## Note
 
-This file is a supplementary, human-readable resource for AI systems. It is not a ranking requirement or a guarantee of inclusion in any search or AI answer.
+All information in this file is based on Ei Thinzar Win's own projects, coursework, and experience. No degrees, certifications, or employment beyond what is listed here are claimed. This file is a supplementary, human-readable resource for AI systems. It is not a ranking requirement or a guarantee of inclusion in any search or AI answer.

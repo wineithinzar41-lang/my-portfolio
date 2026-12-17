@@ -4,6 +4,7 @@ import { skillSpotlights, skillTiers } from '../data/skills'
 import type { SkillLevel } from '../types'
 import { Container } from '../components/layout/Container'
 import { Reveal } from '../components/ui/Reveal'
+import { SectionCrossLinks } from '../components/ui/SectionCrossLinks'
 import { SectionHeading } from '../components/ui/SectionHeading'
 
 const spotlightIcons: Record<
@@ -149,6 +150,16 @@ export function Skills() {
             })}
           </div>
         </Reveal>
+
+        <SectionCrossLinks
+          ariaLabel="Related sections from Skills"
+          links={[
+            { href: '#projects', label: 'Projects' },
+            { href: '#education', label: 'Education' },
+            { href: '#experience', label: 'Experience' },
+            { href: '#about', label: 'About' },
+          ]}
+        />
       </Container>
     </section>
   )

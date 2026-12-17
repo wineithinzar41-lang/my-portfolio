@@ -142,11 +142,25 @@
             "jobTitle": "Full-Stack Developer & Networking Engineer",
             "description": "Full-Stack Developer and Networking Engineer in Myanmar building responsive web applications and hands-on embedded/IoT projects with React, TypeScript, and Node.js.",
             "url": "https://ei-thinzar-win.vercel.app/",
-            "image": "https://ei-thinzar-win.vercel.app/images/profile.jpg",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://ei-thinzar-win.vercel.app/images/profile.jpg",
+              "width": 1612,
+              "height": 2560,
+              "caption": "Portrait of Ei Thinzar Win, Full-Stack Developer and Networking Engineer"
+            },
             "email": "eithinxar@gmail.com",
             "address": {
               "@type": "PostalAddress",
               "addressCountry": "Myanmar"
+            },
+            "affiliation": {
+              "@type": "CollegeOrUniversity",
+              "name": "Computer University"
+            },
+            "hasOccupation": {
+              "@type": "Occupation",
+              "name": "Full-Stack Developer & Networking Engineer"
             },
             "sameAs": [
               "https://github.com/wineithinzar41-lang",
@@ -198,9 +212,14 @@
             "about": {
               "@id": "https://ei-thinzar-win.vercel.app/#person"
             },
-            "hasPart": {
-              "@id": "https://ei-thinzar-win.vercel.app/#profilepage"
-            }
+            "hasPart": [
+              {
+                "@id": "https://ei-thinzar-win.vercel.app/#profilepage"
+              },
+              {
+                "@id": "https://ei-thinzar-win.vercel.app/about/#webpage"
+              }
+            ]
           },
           {
             "@type": "ProfilePage",
@@ -209,6 +228,7 @@
             "name": "Ei Thinzar Win — Portfolio",
             "description": "Portfolio of Ei Thinzar Win, Full-Stack Developer & Networking Engineer in Myanmar.",
             "inLanguage": "en",
+            "dateModified": "2026-12-17",
             "isPartOf": {
               "@id": "https://ei-thinzar-win.vercel.app/#website"
             },
@@ -245,6 +265,9 @@
             explore the intersection of software, networking, and embedded
             technology, working with React, TypeScript, Tailwind CSS, Node.js,
             Express, ESP32, and Arduino.
+          </p>
+          <p>
+            <a href="/about/">Read the detailed About page for Ei Thinzar Win</a>.
           </p>
           <p>
             Email:
@@ -298,6 +321,13 @@
               working physical systems.
             </li>
           </ul>
+          <p>
+            <a href="/about/">Read the full About page</a> or jump to
+            <a href="#education">Education</a>,
+            <a href="#experience">Experience</a>,
+            <a href="#projects">Projects</a>, and
+            <a href="#skills">Skills</a>.
+          </p>
         </section>
 
         <section aria-labelledby="seo-education-heading">

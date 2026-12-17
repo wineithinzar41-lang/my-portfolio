@@ -17,10 +17,15 @@ import { Logo } from '../ui/Logo'
 import { SocialLinks } from '../ui/SocialLinks'
 import { Container } from './Container'
 
-export function Navbar() {
+interface NavbarProps {
+  basePath?: string
+}
+
+export function Navbar({ basePath = '' }: NavbarProps) {
   const [open, setOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
   const active = useActiveSection(sectionIds)
+  const isHomePage = basePath === ''
   const reduceMotion = useReducedMotion()
   const { theme, toggleTheme } = useTheme()
   const { scrollYProgress } = useScroll()
@@ -72,7 +77,7 @@ export function Navbar() {
       >
         <Container className="flex h-[72px] items-center justify-between gap-4">
           <a
-            href="#home"
+            href={`${basePath}#home`}
             onClick={() => setOpen(false)}
             aria-label={`${profile.name} — home`}
             className="flex min-w-0 items-center gap-2.5 rounded-full"
@@ -93,11 +98,11 @@ export function Navbar() {
             className="hidden items-center gap-0.5 rounded-full border border-line bg-surface/70 p-1 shadow-[var(--shadow-nav)] backdrop-blur-xl lg:flex"
           >
             {navItems.map((item) => {
-              const isActive = active === item.id
+              const isActive = isHomePage && active === item.id
               return (
                 <a
                   key={item.id}
-                  href={`#${item.id}`}
+                  href={`${basePath}#${item.id}`}
                   aria-current={isActive ? 'page' : undefined}
                   className={`relative rounded-full px-3.5 py-2 text-[12.5px] font-medium transition-colors duration-200 ${
                     isActive ? 'text-text' : 'text-muted hover:text-text'
@@ -168,7 +173,7 @@ export function Navbar() {
               <GithubIcon size={17} />
             </a>
             <a
-              href="#contact"
+              href={`${basePath}#contact`}
               className="hidden items-center gap-1.5 whitespace-nowrap rounded-full bg-text px-4 py-2.5 text-xs font-semibold text-bg transition-colors hover:bg-text/90 sm:inline-flex"
             >
               Let&apos;s talk
@@ -201,11 +206,11 @@ export function Navbar() {
             <Container className="flex min-h-full flex-col py-6">
               <nav aria-label="Mobile primary" className="flex flex-col">
                 {navItems.map((item, index) => {
-                  const isActive = active === item.id
+                  const isActive = isHomePage && active === item.id
                   return (
                     <motion.a
                       key={item.id}
-                      href={`#${item.id}`}
+                      href={`${basePath}#${item.id}`}
                       onClick={() => setOpen(false)}
                       aria-current={isActive ? 'page' : undefined}
                       initial={{ opacity: 0, x: -12 }}

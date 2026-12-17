@@ -1,7 +1,10 @@
 👩‍💻 Ei Thinzar Win — Personal Portfolio
-Full-Stack Developer | Networking Engineer | Hardware & IoT Enthusiast
+Full-Stack Developer & Networking Engineer | Myanmar
 
 A personal portfolio showcasing my skills, projects, education, and experience in software development, networking, and embedded systems.
+
+Official website: https://ei-thinzar-win.vercel.app/
+Detailed About page: https://ei-thinzar-win.vercel.app/about/
 
 🌐 About Me
 Hello! I'm Ei Thinzar Win, a third-year Computer Technology student at Computer University, Myanmar.
@@ -103,10 +106,13 @@ npm run lint
 I'm open to collaboration, learning opportunities, and interesting projects.
 
 Email: eithinxar@gmail.com
-GitHub: wineithinzar41-lang
-LinkedIn: Connect with me
-Facebook: Visit my profile
-My Portfolio: ei-thinzar-win.vercel.app
+GitHub: https://github.com/wineithinzar41-lang
+LinkedIn: https://www.linkedin.com/in/ei-thinzar-win-6a55ab39a
+Facebook: https://www.facebook.com/share/1AHyMMPyfi/
+Portfolio: https://ei-thinzar-win.vercel.app/
+About page: https://ei-thinzar-win.vercel.app/about/
+
+Official profile identity: Ei Thinzar Win — Full-Stack Developer & Networking Engineer based in Myanmar.
 🎯 My Goal
 To become a versatile Full-Stack Developer and Networking Engineer by continuously improving my software development skills, exploring emerging technologies, and building meaningful hardware and IoT solutions.
 

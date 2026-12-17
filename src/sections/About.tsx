@@ -1,5 +1,5 @@
 import type { ComponentType } from 'react'
-import { Code2, Cpu, Network } from 'lucide-react'
+import { ArrowUpRight, Code2, Cpu, Network } from 'lucide-react'
 import { education } from '../data/education'
 import { profile } from '../data/profile'
 import { Container } from '../components/layout/Container'
@@ -91,6 +91,41 @@ export function About() {
                   </dd>
                 </div>
               </dl>
+
+              <div className="mt-6 border-t border-line pt-5">
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                  <h3 className="text-[10px] font-semibold uppercase tracking-[0.24em] text-muted">
+                    Explore the portfolio
+                  </h3>
+                  <a
+                    href="/about/"
+                    className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-accent-soft transition-colors hover:text-text"
+                  >
+                    Read the full About page
+                    <ArrowUpRight size={13} />
+                  </a>
+                </div>
+                <nav
+                  aria-label="Explore portfolio sections"
+                  className="mt-3 grid gap-2 sm:grid-cols-2"
+                >
+                  {[
+                    { href: '#education', label: 'Education' },
+                    { href: '#experience', label: 'Experience' },
+                    { href: '#projects', label: 'Projects' },
+                    { href: '#skills', label: 'Skills' },
+                  ].map((link) => (
+                    <a
+                      key={link.href}
+                      href={link.href}
+                      className="inline-flex items-center justify-between gap-2 rounded-lg border border-line bg-surface/70 px-3 py-2 text-xs font-medium text-muted-strong transition-colors hover:border-accent/40 hover:text-text"
+                    >
+                      {link.label}
+                      <ArrowUpRight size={13} className="text-accent-soft" />
+                    </a>
+                  ))}
+                </nav>
+              </div>
             </div>
           </Reveal>
 
